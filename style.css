@@ -1,0 +1,28 @@
+div{
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: red;
+    border-radius: 10px;
+    box-shadow: 5px 0px 15px rgb(95, 84, 84);
+}
+body{
+    background-color: rgba(17, 17, 17, 0.849);
+    color: rgb(249, 250, 252);
+}
+form{
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: red;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(95, 84, 84); 
+    display: block; 
+}
+label{
+    display: none;
+}
+
+.mostrar{
+    display:contents;
+}
